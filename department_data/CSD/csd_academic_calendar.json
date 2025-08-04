@@ -1,0 +1,353 @@
+{
+  "academic_year": "2025-2026",
+  "institution": "Lords Institute of Engineering & Technology",
+  "affiliation": "Osmania University, Hyderabad",
+  "calendar_status": "Tentative",
+  "batches": [
+    {
+      "batch_name": "Third Year (LR-23)",
+      "semesters": {
+        "semester_5": {
+          "name": "Semester V (Odd Semester)",
+          "events": [
+            {
+              "sno": 1,
+              "description": "Orientation & Course Registration",
+              "period": "11-07-2025 to 12-07-2025",
+              "duration": "2 Days"
+            },
+            {
+              "sno": 2,
+              "description": "Classwork Commencement (I-Spell)",
+              "period": "14-07-2025 to 06-09-2025",
+              "duration": "8 Weeks"
+            },
+            {
+              "sno": 3,
+              "description": "CIE-1 (Internal Mid Term Test)",
+              "period": "08-09-2025 to 10-09-2025",
+              "duration": "3 Days"
+            },
+            {
+              "sno": 4,
+              "description": "Display of CIE-1 Marks",
+              "period": "17-09-2025",
+              "duration": null
+            },
+            {
+              "sno": 5,
+              "description": "Parents Teachers Meeting-1",
+              "period": "20-09-2025",
+              "duration": null
+            },
+            {
+              "sno": 6,
+              "description": "II-Spell of Instructions",
+              "period": "11-09-2025 to 05-11-2025",
+              "duration": "8 Weeks"
+            },
+            {
+              "sno": 7,
+              "description": "CIE-2 (Internal Mid Term Test)",
+              "period": "06-11-2025 to 08-11-2025",
+              "duration": "3 Days"
+            },
+            {
+              "sno": 8,
+              "description": "Display of CIE-2 Marks",
+              "period": "14-11-2025",
+              "duration": null
+            },
+            {
+              "sno": 9,
+              "description": "Submission of CIE 1 & 2 Average Marks",
+              "period": "19-11-2025",
+              "duration": null
+            },
+            {
+              "sno": 10,
+              "description": "Preparation Holidays & Practical Exams",
+              "period": "10-11-2025 to 22-11-2025",
+              "duration": "2 Weeks"
+            },
+            {
+              "sno": 11,
+              "description": "Theory Semester End Examinations",
+              "period": "24-11-2025 to 06-12-2025",
+              "duration": "2 Weeks"
+            },
+            {
+              "sno": 12,
+              "description": "Result Publication (Tentative)",
+              "period": "05-01-2026 to 10-01-2026",
+              "duration": null
+            }
+          ]
+        },
+        "semester_6": {
+          "name": "Semester VI (Even Semester)",
+          "events": [
+            {
+              "sno": 1,
+              "description": "Orientation & Course Registration",
+              "period": "05-12-2025 to 06-12-2025",
+              "duration": "2 Days"
+            },
+            {
+              "sno": 2,
+              "description": "Classwork Commencement (I-Spell)",
+              "period": "08-12-2025 to 31-01-2026",
+              "duration": "8 Weeks"
+            },
+            {
+              "sno": 3,
+              "description": "CIE-1 (Internal Mid Term Test)",
+              "period": "02-02-2026 to 04-02-2026",
+              "duration": "3 Days"
+            },
+            {
+              "sno": 4,
+              "description": "Display of CIE-1 Marks",
+              "period": "11-02-2026",
+              "duration": null
+            },
+            {
+              "sno": 5,
+              "description": "Parents Teachers Meeting-2",
+              "period": "14-02-2026",
+              "duration": null
+            },
+            {
+              "sno": 6,
+              "description": "II-Spell of Instructions",
+              "period": "05-02-2026 to 01-04-2026",
+              "duration": "8 Weeks"
+            },
+            {
+              "sno": 7,
+              "description": "CIE-2 (Internal Mid Term Test)",
+              "period": "02-04-2026 to 06-04-2026",
+              "duration": "3 Days"
+            },
+            {
+              "sno": 8,
+              "description": "Display of CIE-2 Marks",
+              "period": "11-04-2026",
+              "duration": null
+            },
+            {
+              "sno": 9,
+              "description": "Submission of CIE 1 & 2 Average Marks",
+              "period": "16-04-2026",
+              "duration": null
+            },
+            {
+              "sno": 10,
+              "description": "Preparation Holidays & Practical Exams",
+              "period": "07-04-2026 to 18-04-2026",
+              "duration": "2 Weeks"
+            },
+            {
+              "sno": 11,
+              "description": "Theory Semester End Examinations",
+              "period": "20-04-2026 to 02-05-2026",
+              "duration": "2 Weeks"
+            },
+            {
+              "sno": 12,
+              "description": "Result Publication (Tentative)",
+              "period": "08-06-2026 to 13-06-2026",
+              "duration": null
+            },
+            {
+              "sno": 13,
+              "description": "VII Semester Classwork Commencement",
+              "period": "04-05-2026",
+              "duration": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "batch_name": "Fourth Year (LR-21)",
+      "semesters": {
+        "semester_7": {
+          "name": "Semester VII (Odd Semester)",
+          "events": [
+            {
+              "sno": 1,
+              "description": "Orientation & Course Registration",
+              "period": "11-07-2025 to 12-07-2025",
+              "duration": "2 Days"
+            },
+            {
+              "sno": 2,
+              "description": "Classwork Commencement (I-Spell)",
+              "period": "14-07-2025 to 06-09-2025",
+              "duration": "8 Weeks"
+            },
+            {
+              "sno": 3,
+              "description": "CIE-1 (Internal Mid Term Test)",
+              "period": "08-09-2025 to 10-09-2025",
+              "duration": "3 Days"
+            },
+            {
+              "sno": 4,
+              "description": "Display of CIE-1 Marks",
+              "period": "17-09-2025",
+              "duration": null
+            },
+            {
+              "sno": 5,
+              "description": "Parents Teachers Meeting-1",
+              "period": "20-09-2025",
+              "duration": null
+            },
+            {
+              "sno": 6,
+              "description": "II-Spell of Instructions",
+              "period": "11-09-2025 to 29-10-2025",
+              "duration": "7 Weeks"
+            },
+            {
+              "sno": 7,
+              "description": "CIE-2 (Internal Mid Term Test)",
+              "period": "30-10-2025 to 01-11-2025",
+              "duration": "3 Days"
+            },
+            {
+              "sno": 8,
+              "description": "Display of CIE-2 Marks",
+              "period": "08-11-2025",
+              "duration": null
+            },
+            {
+              "sno": 9,
+              "description": "Submission of CIE 1 & 2 Average Marks",
+              "period": "12-11-2025",
+              "duration": null
+            },
+            {
+              "sno": 10,
+              "description": "Preparation Holidays & Practical Exams",
+              "period": "03-11-2025 to 15-11-2025",
+              "duration": "2 Weeks"
+            },
+            {
+              "sno": 11,
+              "description": "Theory Semester End Examinations",
+              "period": "17-11-2025 to 29-11-2025",
+              "duration": "2 Weeks"
+            },
+            {
+              "sno": 12,
+              "description": "Result Publication (Tentative)",
+              "period": "05-01-2026 to 10-01-2026",
+              "duration": null
+            }
+          ]
+        },
+        "semester_8": {
+          "name": "Semester VIII (Even Semester)",
+          "events": [
+            {
+              "sno": 1,
+              "description": "Orientation & Course Registration",
+              "period": "28-11-2025 to 29-11-2025",
+              "duration": "2 Days"
+            },
+            {
+              "sno": 2,
+              "description": "Classwork Commencement (I-Spell)",
+              "period": "01-12-2025 to 07-01-2026",
+              "duration": "6.5 Weeks"
+            },
+            {
+              "sno": 3,
+              "description": "CIE-1 (Internal Mid Term Test)",
+              "period": "08-01-2026 to 10-01-2026",
+              "duration": "3 Days"
+            },
+            {
+              "sno": 4,
+              "description": "Display of CIE-1 Marks",
+              "period": "19-01-2026",
+              "duration": null
+            },
+            {
+              "sno": 5,
+              "description": "Parents Teachers Meeting-2",
+              "period": "21-01-2026",
+              "duration": null
+            },
+            {
+              "sno": 6,
+              "description": "II-Spell of Instructions",
+              "period": "12-01-2026 to 25-02-2026",
+              "duration": "6.5 Weeks"
+            },
+            {
+              "sno": 7,
+              "description": "CIE-2 (Internal Mid Term Test)",
+              "period": "26-02-2026 to 28-02-2026",
+              "duration": "3 Days"
+            },
+            {
+              "sno": 8,
+              "description": "Display of CIE-2 Marks",
+              "period": "07-03-2026",
+              "duration": null
+            },
+            {
+              "sno": 9,
+              "description": "Submission of CIE 1 & 2 Average Marks",
+              "period": "11-03-2026",
+              "duration": null
+            },
+            {
+              "sno": 10,
+              "description": "Preparation Holidays & Project Exams",
+              "period": "02-03-2026 to 14-03-2026",
+              "duration": "2 Weeks"
+            },
+            {
+              "sno": 11,
+              "description": "Theory Semester End Examinations",
+              "period": "16-03-2026 to 28-03-2026",
+              "duration": "2 Weeks"
+            },
+            {
+              "sno": 12,
+              "description": "Result Publication (Tentative)",
+              "period": "27-04-2026 to 02-05-2026",
+              "duration": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "key_notes": [
+    "Tentative Calendar: Subject to change per guidelines from Telangana Govt., College Council, or Governing Body.",
+    "Holiday Adjustments: Mid-term tests rescheduled if they clash with public holidays.",
+    "Teaching Modes: Classes may be offline, online, or blended.",
+    "Syllabus Review: HODs must ensure timely syllabus completion.",
+    "Holidays: Dussehra, Sankranti, and Summer Vacation as per Osmania University."
+  ],
+  "departments": [
+    "Civil",
+    "EEE",
+    "ECE",
+    "ME",
+    "CSE",
+    "CSM",
+    "AIML",
+    "CSD",
+    "CS",
+    "INF",
+    "S&H",
+    "MBA"
+  ]
+}

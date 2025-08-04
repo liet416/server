@@ -1,0 +1,162 @@
+{
+  "department_name": "Computer Science & Data Science",
+  "head_of_department": "Mr.Syed Mushtaq Ali",
+  "academic_calendar": "csd_academic_calendar.json",
+  "faculty": [
+    {
+      "name": "Dr. Sarah Johnson",
+      "subjects": ["Data Science Fundamentals", "Research Methodology"],
+      "office": "Room 301, CSD Block",
+      "email": "sarah.johnson@college.edu",
+      "office_hours": "Mon-Wed-Fri 2:00-4:00 PM"
+    },
+    {
+      "name": "Dr. Rajesh Kumar",
+      "subjects": ["Machine Learning", "Deep Learning"],
+      "office": "Room 302, CSD Block", 
+      "email": "rajesh.kumar@college.edu",
+      "office_hours": "Tue-Thu 10:00-12:00 PM"
+    },
+    {
+      "name": "Prof. Priya Sharma",
+      "subjects": ["Data Structures", "Algorithms"],
+      "office": "Room 303, CSD Block",
+      "email": "priya.sharma@college.edu", 
+      "office_hours": "Mon-Fri 11:00 AM-1:00 PM"
+    },
+    {
+      "name": "Dr. Amit Patel",
+      "subjects": ["Database Management", "Big Data Analytics"],
+      "office": "Room 304, CSD Block",
+      "email": "amit.patel@college.edu",
+      "office_hours": "Wed-Fri 3:00-5:00 PM"
+    },
+    {
+      "name": "Prof. Neha Gupta",
+      "subjects": ["Python Programming", "Web Development"],
+      "office": "Room 305, CSD Block",
+      "email": "neha.gupta@college.edu",
+      "office_hours": "Tue-Thu 9:00-11:00 AM"
+    },
+    {
+      "name": "Dr. Vikram Singh",
+      "subjects": ["Statistics", "Data Visualization"],
+      "office": "Room 306, CSD Block",
+      "email": "vikram.singh@college.edu",
+      "office_hours": "Mon-Wed 1:00-3:00 PM"
+    },
+    {
+      "name": "Mr. Aqeel Haider Shams",
+      "subjects": ["Python Programming"],
+      "office": "Room 307, CSD Block",
+      "email": "aqeel.shams@college.edu",
+      "office_hours": "Mon-Wed-Fri 10:00-12:00 PM"
+    }
+  ],
+  "subjects": [
+    {
+      "code": "CSD501",
+      "name": "Machine Learning",
+      "credits": 4,
+      "faculty": "Dr. Rajesh Kumar",
+      "syllabus": [
+        "Supervised Learning",
+        "Unsupervised Learning", 
+        "Neural Networks",
+        "Model Evaluation",
+        "Ensemble Methods"
+      ]
+    },
+    {
+      "code": "CSD502",
+      "name": "Deep Learning",
+      "credits": 3,
+      "faculty": "Dr. Rajesh Kumar",
+      "syllabus": [
+        "Neural Networks",
+        "Convolutional Neural Networks",
+        "Recurrent Neural Networks",
+        "Transformer Architecture",
+        "Computer Vision"
+      ]
+    },
+    {
+      "code": "CSD503",
+      "name": "Data Structures",
+      "credits": 4,
+      "faculty": "Prof. Priya Sharma",
+      "syllabus": [
+        "Arrays and Linked Lists",
+        "Stacks and Queues",
+        "Trees and Graphs",
+        "Hash Tables",
+        "Advanced Data Structures"
+      ]
+    },
+    {
+      "code": "CSD504",
+      "name": "Algorithms",
+      "credits": 4,
+      "faculty": "Prof. Priya Sharma",
+      "syllabus": [
+        "Sorting and Searching",
+        "Dynamic Programming",
+        "Greedy Algorithms",
+        "Graph Algorithms",
+        "Algorithm Analysis"
+      ]
+    },
+    {
+      "code": "CSD505",
+      "name": "Database Management",
+      "credits": 3,
+      "faculty": "Dr. Amit Patel",
+      "syllabus": [
+        "Relational Model",
+        "SQL",
+        "Database Design",
+        "Transactions",
+        "NoSQL Databases"
+      ]
+    },
+    {
+      "code": "CSD506",
+      "name": "Big Data Analytics",
+      "credits": 3,
+      "faculty": "Dr. Amit Patel", 
+      "syllabus": [
+        "Hadoop Ecosystem",
+        "MapReduce",
+        "Spark",
+        "Data Processing",
+        "Analytics Tools"
+      ]
+    },
+    {
+      "code": "CSD507",
+      "name": "Statistics",
+      "credits": 3,
+      "faculty": "Dr. Vikram Singh",
+      "syllabus": [
+        "Descriptive Statistics",
+        "Probability Theory",
+        "Hypothesis Testing",
+        "Regression Analysis",
+        "Statistical Inference"
+      ]
+    },
+    {
+      "code": "CSD508",
+      "name": "Data Visualization",
+      "credits": 3,
+      "faculty": "Dr. Vikram Singh",
+      "syllabus": [
+        "Visualization Principles",
+        "Chart Types",
+        "Interactive Visualizations",
+        "Dashboard Design",
+        "Tools and Libraries"
+      ]
+    }
+  ]
+}

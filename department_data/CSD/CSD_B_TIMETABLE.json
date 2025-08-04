@@ -1,0 +1,93 @@
+{
+  "academic_year": "2025-26",
+  "semester": "ODD",
+  "class_in_charge": "Mrs. Y. Shakuntala",
+  "semester_number": "5",
+  "section": "B",
+  "effective_from": "14-07-2025",
+  "room_number": "313",
+  "periods": [
+    { "id": "I", "start": "9:30 AM", "end": "10:30 AM" },
+    { "id": "II", "start": "10:30 AM", "end": "11:30 AM" },
+    { "id": "III", "start": "11:30 AM", "end": "12:30 PM" },
+    { "id": "LUNCH", "start": "12:30 PM", "end": "1:30 PM" },
+    { "id": "IV", "start": "1:30 PM", "end": "2:30 PM" },
+    { "id": "V", "start": "2:30 PM", "end": "3:30 PM" },
+    { "id": "VI", "start": "3:30 PM", "end": "4:30 PM" }
+  ],
+  "timetable": {
+    "MON": ["SE", "AI", "FSWD", "LUNCH", "MC", "CN", "TT"],
+    "TUE": ["FSWD", "AI", "A&R", "LUNCH", "SE", "CN", "Library"],
+    "WED": ["MC", "AI", "CN", "LUNCH", "AI Lab [3B]", "AI Lab [3B]", "AI Lab [3B]"],
+    "THUR": ["SE", "AI", "FSWD", "LUNCH", "FSWD Lab [3B]", "FSWD Lab [3B]", "FSWD Lab [3B]"],
+    "FRI": ["CN", "MC", "A&R", "LUNCH", "NAMAZ", "R&D", "R&D"],
+    "SAT": ["SE Lab [3B]", "SE Lab [3B]", "SE Lab [3B]", "LUNCH", "SE", "FSWD", "Sports"]
+  },
+  "courses": [
+    {
+      "sno": 1,
+      "course_code": "U23CD501",
+      "subject": "Software Engineering",
+      "acronym": "SE",
+      "credits": 3,
+      "faculty": "Mrs. Y Shakuntala"
+    },
+    {
+      "sno": 2,
+      "course_code": "U23CD502",
+      "subject": "Full Stack Web Development",
+      "acronym": "FSWD",
+      "credits": 3,
+      "faculty": "Mr. Ashfaq"
+    },
+    {
+      "sno": 3,
+      "course_code": "U23CM502",
+      "subject": "Artificial Intelligence",
+      "acronym": "AI",
+      "credits": 3,
+      "faculty": "Ms. Nagma Arshin"
+    },
+    {
+      "sno": 4,
+      "course_code": "U23CD504",
+      "subject": "Computer Networks",
+      "acronym": "CN",
+      "credits": 3,
+      "faculty": "Mrs. Zeba madam"
+    },
+    {
+      "sno": 5,
+      "course_code": "U23MB502",
+      "subject": "Managerial Communication",
+      "acronym": "MC",
+      "credits": 3,
+      "faculty": "Mr. Kashif"
+    },
+    {
+      "sno": 6,
+      "course_code": "U23CD5L1",
+      "subject": "Software Engineering Lab",
+      "acronym": "SE Lab",
+      "credits": 1.5,
+      "faculty": "Mrs. Y Shakuntala, Mr. Aqeel Haider"
+    },
+    {
+      "sno": 7,
+      "course_code": "U23CD5L2",
+      "subject": "Full Stack Web Development Lab",
+      "acronym": "FSWD Lab",
+      "credits": 1.5,
+      "faculty": "Mr. Ashfaq, Mr. Tariq Khan"
+    },
+    {
+      "sno": 8,
+      "course_code": "U23CM5L2",
+      "subject": "Artificial Intelligence Lab",
+      "acronym": "AI Lab",
+      "credits": 1.5,
+      "faculty": "Syed Arfath Ali, Mrs. Eshwari"
+    }
+  ]
+}
+

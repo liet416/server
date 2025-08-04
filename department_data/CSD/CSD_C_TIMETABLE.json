@@ -1,0 +1,92 @@
+{
+  "academic_year": "2025-26",
+  "semester": "ODD",
+  "class_in_charge": "Mr. Asif Ahmed",
+  "semester_number": "V",
+  "section": "C",
+  "effective_from": "14-07-2025",
+  "room_number": "309",
+  "periods": [
+    { "id": "I", "start": "9:30 AM", "end": "10:30 AM" },
+    { "id": "II", "start": "10:30 AM", "end": "11:30 AM" },
+    { "id": "III", "start": "11:30 AM", "end": "12:30 PM" },
+    { "id": "LUNCH", "start": "12:30 PM", "end": "1:30 PM" },
+    { "id": "IV", "start": "1:30 PM", "end": "2:30 PM" },
+    { "id": "V", "start": "2:30 PM", "end": "3:30 PM" },
+    { "id": "VI", "start": "3:30 PM", "end": "4:30 PM" }
+  ],
+  "timetable": {
+    "MON": ["FSWD", "MC", "SE", "LUNCH", "A&R", "CN", "TT"],
+    "TUE": ["MC", "SE", "FSWD", "LUNCH", "FSWD Lab [3C]", "FSWD Lab [3C]", "FSWD Lab [3C]"],
+    "WED": ["FSWD", "CN", "SE", "LUNCH", "AI", "A&R", "Library"],
+    "THUR": ["AI Lab [3C]", "AI Lab [3C]", "AI Lab [3C]", "LUNCH", "FSWD", "CN", "AI"],
+    "FRI": ["SE Lab [3C]", "SE Lab [3C]", "SE Lab [3C]", "LUNCH", "NAMAZ", "R&D", "R&D"],
+    "SAT": ["AI", "AI", "MC", "LUNCH", "SE", "CN", "Sports"]
+  },
+  "courses": [
+    {
+      "sno": 1,
+      "course_code": "U23CD501",
+      "subject": "Software Engineering",
+      "acronym": "SE",
+      "credits": 3,
+      "faculty": "Mr. Asif Ahmed"
+    },
+    {
+      "sno": 2,
+      "course_code": "U23CD502",
+      "subject": "Full Stack Web Development",
+      "acronym": "FSWD",
+      "credits": 3,
+      "faculty": "Mr. Md Anjar Ahsan"
+    },
+    {
+      "sno": 3,
+      "course_code": "U23CM502",
+      "subject": "Artificial Intelligence",
+      "acronym": "AI",
+      "credits": 3,
+      "faculty": "Mr. Md Asif Raza"
+    },
+    {
+      "sno": 4,
+      "course_code": "U23CD504",
+      "subject": "Computer Networks",
+      "acronym": "CN",
+      "credits": 3,
+      "faculty": "Mr. Mirza Yunus Ali Baig"
+    },
+    {
+      "sno": 5,
+      "course_code": "U23MB502",
+      "subject": "Managerial Communication",
+      "acronym": "MC",
+      "credits": 3,
+      "faculty": "Mr. Kashif"
+    },
+    {
+      "sno": 6,
+      "course_code": "U23CD5L1",
+      "subject": "Software Engineering Lab",
+      "acronym": "SE Lab",
+      "credits": 1.5,
+      "faculty": "Mr. Asif Ahmed, Miss Zoya Tabassum"
+    },
+    {
+      "sno": 7,
+      "course_code": "U23CD5L2",
+      "subject": "Full Stack Web Development Lab",
+      "acronym": "FSWD Lab",
+      "credits": 1.5,
+      "faculty": "Mr. Md Anjar Ahsan, Mr. Mirza Yunus Ali Baig"
+    },
+    {
+      "sno": 8,
+      "course_code": "U23CM5L2",
+      "subject": "Artificial Intelligence Lab",
+      "acronym": "AI Lab",
+      "credits": 1.5,
+      "faculty": "Miss. Pooja, Miss Zoya Tabassum"
+    }
+  ]
+}
